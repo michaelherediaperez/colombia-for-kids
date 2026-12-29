@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colombia for Kids</title>
+<link rel="stylesheet" href="css/deck.css">
+</head>
+<body>
+<div id="stage">
+
+<!-- TITLE -->
+<section class="slide dark" id="s-title">
+  <svg class="abs" id="titleMap" style="right:80px;top:20px;width:900px;height:1035px" viewBox="0 0 1000 1150"></svg>
+  <svg class="abs" id="titlePlane" style="inset:0;width:1920px;height:1080px" viewBox="0 0 1920 1080"></svg>
+  <div class="abs" style="left:128px;top:150px;width:1100px">
+    <p class="in" style="--i:0;font:600 64px/1 var(--sans);color:var(--gold)">¡Hola! · 你好 · Hello</p>
+    <h1 class="in" style="--i:1;font:600 240px/0.95 var(--serif);margin-top:50px;letter-spacing:-.02em">Colombia</h1>
+    <p class="in" style="--i:2;font:700 150px/1 var(--sans);margin-top:10px;letter-spacing:.08em">哥伦比亚</p>
+    <div class="in" style="--i:3;display:flex;flex-direction:column;width:360px;height:220px;margin-top:60px;border-radius:14px;overflow:hidden">
+      <div style="flex:2;background:#FCD116"></div><div style="flex:1;background:#003893"></div><div style="flex:1;background:#CE1126"></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO AM I -->
+<section class="slide light" id="s-me">
+  <div class="abs" style="left:70px;top:70px;width:1130px;height:940px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:16px">
+    <div class="ph sq rel pop" data-photo="manizales6" style="--i:0;grid-area:1/1/2/3;width:auto;height:auto"></div>
+    <div class="ph sq rel pop" data-photo="manizales1" style="--i:1;grid-area:1/3/2/4;width:auto;height:auto"></div>
+    <div class="ph sq rel pop" data-photo="manizales2" style="--i:2;grid-area:2/1/3/2;width:auto;height:auto"></div>
+    <div class="ph sq rel pop" data-photo="manizales5" style="--i:3;grid-area:2/2/3/4;width:auto;height:auto"></div>
+    <div class="ph sq rel pop" data-photo="manizales3" style="--i:4;grid-area:3/1/4/2;width:auto;height:auto"></div>
+    <div class="ph sq rel pop" data-photo="manizales4" style="--i:5;grid-area:3/2/4/3;width:auto;height:auto"></div>
+    <div class="ph sq rel pop" data-photo="manizales7" style="--i:6;grid-area:3/3/4/4;width:auto;height:auto"></div>
+  </div>
+  <div class="abs" style="left:1260px;top:90px;width:620px">
+    <h2 class="title in" style="--i:1;font-size:84px;white-space:nowrap">I’m Michael,<br>from <span class="hl">Manizales</span></h2>
+  </div>
+  <svg class="abs map in" id="meMap" style="--i:3;left:1290px;top:360px;width:560px;height:644px" viewBox="0 0 1000 1150"></svg>
+</section>
+
+<!-- WHERE IS COLOMBIA: the plane takes off by itself, Shanghai to Bogotá, and the kilometres count up -->
+<section class="slide dark" id="s-world">
+  <svg class="abs" id="worldMap" style="left:85px;top:190px;width:1750px;height:870px" viewBox="0 0 1700 845"></svg>
+  <h2 class="title in abs" style="--i:0;left:128px;top:60px;font-size:104px">Where is Colombia?</h2>
+  <p id="km">0<small style="font-size:.6em"> km</small></p>
+</section>
+
+<!-- HOW BIG -->
+<section class="slide dark" id="s-size">
+  <div class="abs until" data-until="3" style="inset:0">
+    <svg class="abs" id="euMap" style="left:620px;top:140px;width:1700px;height:900px;overflow:visible" viewBox="0 0 1700 900"></svg>
+  </div>
+  <div class="abs st fade until" data-at="3" data-until="4" style="inset:0">
+    <svg class="abs" id="afMap" style="left:700px;top:70px;width:1170px;height:900px" viewBox="0 0 1300 1000"></svg>
+    <p class="abs" style="left:1610px;top:600px;font:700 52px/1 var(--sans);white-space:nowrap">Ethiopia <i class="flag" data-flag="ethiopia"></i></p>
+  </div>
+  <div class="abs st fade" data-at="4" style="inset:0">
+    <svg class="abs" id="chMap" style="left:760px;top:180px;width:1100px;height:856px" viewBox="0 0 900 700"></svg>
+  </div>
+  <h2 class="title in abs" style="--i:0;left:128px;top:90px;font-size:104px">How big is<br>Colombia?</h2>
+  <div class="abs st until big" data-at="2" data-until="3" style="left:128px;top:470px">Spain <i class="flag" data-flag="spain"></i><br>+ France <i class="flag" data-flag="france"></i><br>+ Portugal <i class="flag" data-flag="portugal"></i></div>
+  <div class="abs st until big" data-at="3" data-until="4" style="left:128px;top:470px"><b>26</b>Colombias<br>in Africa</div>
+  <div class="abs st big" data-at="4" style="left:128px;top:470px"><b>8</b>Colombias<br>in China <i class="flag" data-flag="china"></i></div>
+</section>
+
+<!-- GEOGRAPHY: the relief map; the names appear with each click -->
+<section class="slide dark" id="s-geo">
+  <h2 class="title in abs" style="--i:0;left:110px;top:330px;font-size:130px">Big<br>mountains,<br>two oceans</h2>
+  <div class="box pop" style="--i:1;left:900px;top:45px;width:930px;height:990px">
+    <div class="ph sq" data-photo="relief"></div>
+    <p class="tag st" data-at="1" style="left:660px;top:500px">The Andes</p>
+    <p class="tag st" data-at="2" style="left:120px;top:590px">Pacific<br>Ocean</p>
+    <p class="tag st" data-at="3" style="left:440px;top:75px">Caribbean Sea</p>
+  </div>
+</section>
+
+<!-- NATURAL REGIONS -->
+<section class="slide light" id="s-regions">
+  <svg class="abs map" id="regMap" style="left:960px;top:20px;width:900px;height:1035px" viewBox="0 0 1000 1150"></svg>
+  <h2 class="title in abs" style="--i:0;left:128px;top:80px;font-size:104px">One country,<br>six worlds</h2>
+  <div class="abs" id="regLegend" style="left:128px;top:380px;display:grid;gap:34px"></div>
+</section>
+
+<!-- DIVIDER -->
+<section class="slide light sec" id="d-look" style="--b1:#49A9DE;--b2:#5DB5E6">
+  <div class="rays"></div>
+  <div class="mid"><h2 class="title">Let’s look around!</h2><p class="in" style="--i:6">¡A explorar!</p></div>
+</section>
+
+<!-- POSTCARDS: one click per photo -->
+<section class="slide dark" id="s-post">
+  <svg class="abs map" id="postMap" style="left:70px;top:330px;width:600px;height:690px" viewBox="0 0 1000 1150"></svg>
+  <h2 class="title in abs" style="--i:0;left:80px;top:80px;font-size:92px">Hot, cold,<br>dry and wet</h2>
+  <div id="postcards"></div>
+</section>
+
+<!-- HUMMINGBIRDS of the páramo, right after the volcano -->
+<section class="slide dark" id="s-birds">
+  <h2 class="title in abs" style="--i:0;left:80px;top:60px;font-size:120px">Hummingbirds</h2>
+  <p class="in abs" style="--i:2;left:84px;top:190px;font:600 60px/1 var(--sans);color:var(--gold)">They live near my snowy volcano</p>
+  <div id="birds"></div>
+</section>
+
+<!-- POSTCARDS, second pile -->
+<section class="slide dark" id="s-post2">
+  <svg class="abs map" id="postMap2" style="left:70px;top:330px;width:600px;height:690px" viewBox="0 0 1000 1150"></svg>
+  <h2 class="title in abs" style="--i:0;left:80px;top:80px;font-size:92px">Hot, cold,<br>dry and wet</h2>
+  <div id="postcards2"></div>
+</section>
+
+<!-- CITIES: one click per photo -->
+<section class="slide light" id="s-cities">
+  <svg class="abs map" id="cityMap" style="left:70px;top:330px;width:600px;height:690px" viewBox="0 0 1000 1150"></svg>
+  <h2 class="title in abs" style="--i:0;left:80px;top:80px;font-size:120px">Our cities</h2>
+  <div id="cities"></div>
+</section>
+
+<!-- SMALL TOWNS: one click per photo -->
+<section class="slide light" id="s-towns">
+  <svg class="abs map" id="townMap" style="left:70px;top:330px;width:600px;height:690px" viewBox="0 0 1000 1150"></svg>
+  <h2 class="title in abs" style="--i:0;left:80px;top:80px;font-size:102px">Small towns</h2>
+  <div id="towns"></div>
+</section>
+
+<!-- DIVIDER -->
+<section class="slide light sec" id="d-regions" style="--b1:#F4B41A;--b2:#F7C243">
+  <div class="rays"></div>
+  <div class="mid"><h2 class="title">Let’s dance and eat!</h2><p class="in" style="--i:6">¡A bailar y a comer!</p></div>
+</section>
+
+<!-- A music slide per region, most with a food slide: generated by js/deck.js -->
+<div id="spots"></div>
+
+<!-- DIVIDER -->
+<section class="slide light sec" id="d-amazon" style="--b1:#3FA566;--b2:#50B176">
+  <div class="rays"></div>
+  <div class="mid"><h2 class="title" style="font-size:150px">Do you know the Amazon?</h2><p class="in" style="--i:6">¿Conocen el Amazonas?</p></div>
+</section>
+
+<!-- THE AMAZON: its music slide, then the animals (one row per click) -->
+<div id="jungle"></div>
+<section class="slide dark" id="s-animals" style="--rc:#3FA566">
+  <h2 class="title in abs" style="--i:0;left:70px;top:45px;font-size:92px;white-space:nowrap">The Amazon, a kingdom of nature</h2>
+  <div id="animals"></div>
+</section>
+
+<!-- DIVIDER -->
+<section class="slide light sec" id="d-game" style="--b1:#2BA39A;--b2:#38B0A7">
+  <div class="rays"></div>
+  <div class="mid"><h2 class="title">Time to play!</h2><p class="in" style="--i:6">¡A jugar!</p></div>
+</section>
+
+<!-- GUESS THE SOUND, one slide per round: generated by js/deck.js -->
+<div id="game"></div>
+
+<!-- DIVIDER -->
+<section class="slide light sec" id="d-christmas" style="--b1:#D64933;--b2:#E0604B">
+  <div class="rays"></div>
+  <div class="mid"><h2 class="title">Christmas time!</h2><p class="in" style="--i:6">¡Feliz Navidad!</p></div>
+</section>
+
+<!-- CHRISTMAS 1: the streets -->
+<section class="slide dark" id="s-streets">
+  <div class="garland"></div>
+  <h2 class="title in abs" style="--i:0;left:80px;top:90px;font-size:110px">Streets full of light</h2>
+  <div id="streets"></div>
+</section>
+
+<!-- CHRISTMAS 2: cooking -->
+<section class="slide light" id="s-cooking">
+  <div class="garland"></div>
+  <h2 class="title in abs" style="--i:0;left:80px;top:90px;font-size:110px">We cook <span class="hl">together</span></h2>
+  <div class="aud in abs" data-audio="decembrina" data-play-at="1" style="--i:4;left:1420px;top:90px"></div>
+  <div id="cooking"></div>
+</section>
+
+<!-- CHRISTMAS 3: the table; each click zooms into one food, the last click shows the whole table again -->
+<section class="slide dark" id="s-table">
+  <div class="garland"></div>
+  <h2 class="title in abs" style="--i:0;left:80px;top:80px;font-size:110px">Christmas food</h2>
+  <div class="box pop" style="--i:1;left:249px;top:215px;width:1422px;height:800px"><div class="ph sq has"><div class="zoom" id="tableZoom" style="background-image:url(media/navidad-mesa.jpg)"></div></div><div id="tableNames"></div></div>
+</section>
+
+<!-- CHRISTMAS 4: at home -->
+<section class="slide light" id="s-home">
+  <div class="garland"></div>
+  <h2 class="title in abs" style="--i:0;left:80px;top:90px;font-size:110px">Christmas <span class="hl">at my home</span></h2>
+  <div id="home"></div>
+</section>
+
+<!-- CLOSING -->
+<section class="slide dark" id="s-end">
+  <svg class="abs map" id="endMap" style="left:980px;top:20px;width:900px;height:1035px" viewBox="0 0 1000 1150"></svg>
+  <div class="abs" style="left:128px;top:270px;width:900px">
+    <p class="in yay" style="--i:0;font:800 200px/1 var(--serif);color:var(--gold)">¡Gracias!</p>
+    <p class="in" style="--i:1;margin-top:40px;font:600 100px/1.2 var(--serif)">谢谢<br>Thank you</p>
+  </div>
+  <p class="source" style="width:900px">Manizales photos at night, of the volcano and of downtown: Nicolás Ramírez (@jnramirezgiraldo). Hummingbird photos: @josebastianql. Relief map: Servicio Geológico Colombiano.</p>
+</section>
+
+</div>
+<div id="bar"></div><div id="count"></div>
+
+<script src="js/mapdata.js"></script>
+<script src="js/media.js"></script>
+<script src="js/deck.js"></script>
+</body>
+</html>
