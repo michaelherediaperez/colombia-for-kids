@@ -19,8 +19,6 @@ By **Michael Heredia Pérez**, from Manizales, Colombia.
 
 Press → to go on, ← to go back, and F for full screen.
 
-There is also a PowerPoint copy and the script I read, both in [`backup/`](backup).
-
 ## About the photos and the music
 
 I made this presentation to share my country with children. It is not for profit, and I mean no harm to anyone's work.
