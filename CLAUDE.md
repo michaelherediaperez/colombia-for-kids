@@ -37,7 +37,7 @@ Plain HTML/CSS/JS, no build step; works offline from disk. Canvas fixed at 1920�
 - [ ] Published on 29 December 2026 with a copyright note in the README (his decision). Photo licenses are still mostly unchecked (media/CREDITS.md) and the clips are commercial recordings: remove or credit anything an author asks about.
 
 ## Environment notes
-- Unused photos and sounds were removed on 29 December 2026; the old history was replaced by one commit. A private copy is in Documents/colombia-for-kids-old-history.bundle (never publish it).
+- Unused photos and sounds were removed on 29 December 2026; the old history was replaced by one commit.
 - Windows + PowerShell. Keep the repo OUTSIDE OneDrive (OneDrive locks `.git` files).
 - He is in mainland China: GitHub, npm and Anthropic need Astrill VPN (full-VPN mode preferred; fallback OpenWeb + `git config --global http(s).proxy http://127.0.0.1:PORT`). If a push/pull fails with “connection reset”, it’s the VPN, not the repo.
 - Work is on `main`, pushed to `origin` (github.com/michaelherediaperez/colombia-for-kids, public).
